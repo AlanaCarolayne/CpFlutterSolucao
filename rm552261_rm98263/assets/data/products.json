@@ -1,0 +1,23 @@
+[
+{
+"id": 1,
+"imagem": "../images/pizza.png",
+"nome": "pizza",
+"descrição": "icon de comida italiana",
+"preco": "50"
+},
+{
+"id": 2 ,
+"imagem": "../images/pizza.png",
+"nome": "hamburguer",
+"descrição": "icon de comida de fast food",
+"preco": "30"
+},
+{
+"id": 3,
+"imagem": "../images/pizza.png",
+"nome": "sushi",
+"descrição": "icon de comida japonesa",
+"preco": "80"
+}
+]
